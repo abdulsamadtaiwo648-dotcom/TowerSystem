@@ -1,0 +1,14 @@
+C:\Users\HP\test\TowerSystem\bin\Debug\net10.0\TowerSystem.exe
+C:\Users\HP\test\TowerSystem\bin\Debug\net10.0\TowerSystem.deps.json
+C:\Users\HP\test\TowerSystem\bin\Debug\net10.0\TowerSystem.runtimeconfig.json
+C:\Users\HP\test\TowerSystem\bin\Debug\net10.0\TowerSystem.dll
+C:\Users\HP\test\TowerSystem\bin\Debug\net10.0\TowerSystem.pdb
+C:\Users\HP\test\TowerSystem\obj\Debug\net10.0\TowerSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\test\TowerSystem\obj\Debug\net10.0\TowerSystem.AssemblyInfoInputs.cache
+C:\Users\HP\test\TowerSystem\obj\Debug\net10.0\TowerSystem.AssemblyInfo.cs
+C:\Users\HP\test\TowerSystem\obj\Debug\net10.0\TowerSystem.csproj.CoreCompileInputs.cache
+C:\Users\HP\test\TowerSystem\obj\Debug\net10.0\TowerSystem.dll
+C:\Users\HP\test\TowerSystem\obj\Debug\net10.0\refint\TowerSystem.dll
+C:\Users\HP\test\TowerSystem\obj\Debug\net10.0\TowerSystem.pdb
+C:\Users\HP\test\TowerSystem\obj\Debug\net10.0\TowerSystem.genruntimeconfig.cache
+C:\Users\HP\test\TowerSystem\obj\Debug\net10.0\ref\TowerSystem.dll
