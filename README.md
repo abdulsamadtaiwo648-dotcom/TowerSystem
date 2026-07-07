@@ -71,13 +71,17 @@ dotnet --version
 ### Clone the repository
 
 ```bash
-git clone https://github.com/abdulsamadtaiwo648-dotcom/TowerManagementSystem.git
+git clone https://github.com/abdulsamadtaiwo648-dotcom/TowerSystem.git
 ```
 
 ### Navigate into the project
 
 ```bash
-cd TowerManagementSystem
+cd TowerSystem
+```
+
+```bash
+cd TowerSystem
 ```
 
 ### Run the project
