@@ -25,20 +25,22 @@ public class Action
 
             foreach (Tower tower in towers)
             {
-                Tower.ViewTower(tower);
                 if (tower.Id == id)
                 {
+                Tower.ViewTower(tower);
                     Console.WriteLine("Confirm to delete. yes/no");
                     string delete = Console.ReadLine() ?? "";
                     if (delete == "yes")
                     {
-                        towerToDelete = tower;
+                        Storage.DeleteTower(id);
+                         Console.WriteLine("Tower deleted successfully.");
+                        return;
                     }
                     else
                     {
+                        Console.WriteLine("Deletion Cancelled");
                         return;
                     }
-                    break;
                 }
             }
 
@@ -85,24 +87,26 @@ public class Action
                     while (true)
                     {
                         {
-                            
+
                             found = true;
+                            
                             Tower.ViewTower(t);
+
                             t.Name = Tower.GetInput("Enter Tower New Name: ");
                             t.Locate = Tower.GetInput("Enter Tower New Location: ");
                             t.Status = Tower.GetInput("Enter Tower New Status: ");
                             Console.WriteLine("Tower Edited successfully.");
-
                             Tower.ViewTower(t);
                             Console.WriteLine("Confirm Tower Information. Ok/ReEdit");
                             string Ok = Console.ReadLine() ?? "";
 
-                            if (Ok == "Ok")
+                            if (Ok.Equals("Ok", StringComparison.OrdinalIgnoreCase))
                             {
+                                Storage.Edit(t);
                                 Console.WriteLine("Tower Successfully Edited");
                                 return;
                             }
-                            else if (Ok == "ReEdit")
+                            else if (Ok.Equals("ReEdit", StringComparison.OrdinalIgnoreCase))
                             {
                                 continue;
                             }

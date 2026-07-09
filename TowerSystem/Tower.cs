@@ -346,6 +346,8 @@ public class Tower
             break;
         }
 
+        
+
         Tower tower = new Tower(name, location, status);
         tower.CreatedAt = DateTime.Now;
         return tower;
@@ -389,11 +391,12 @@ public class Tower
 
     static void Main()
     {
-        string path = "tower.json";
+        Storage.InitializeDatabase();
+        
         int choice = 0;
+        
 
-        List<Tower> Towers;
-        Towers = Storage.LoadTowers(path);
+        List<Tower> Towers = Storage.LoadTowers();
         while (choice != 7)
         {
 
@@ -428,79 +431,36 @@ public class Tower
 
             switch (choice)
             {
-                case 1:
-                    Tower newTower = Add();
-                    if (Towers != null)
-                    {
-                        newTower.Id = Towers.Count + 1;
-                    }
-                    Towers?.Add(newTower);
-                    if (Towers != null)
-                    {
-                        Storage.SaveTower(Towers, path);
-                    }
-                    Console.WriteLine("Tower Added Succefully");
-                    if (!Yes())
-                    {
-                        return;
-                    }
-                    break;
-                case 2:
-                    if (Towers == null)
-                    {
-                        Console.WriteLine("Tower is Empty");
-                        if (!Yes())
-                        {
-                            return;
-                        }
-                        continue;
-                    }
-                    View(Towers);
+               case 1:
+                Tower newTower = Add();                      // Create tower
+                    Storage.AddTower(newTower);
+                Console.WriteLine($"Added tower: Name={newTower.Name}, Location={newTower.Locate}, Status={newTower.Status}");                 // Insert into DB
+              Towers = Storage.LoadTowers();              // Reload list
+                    Console.WriteLine("Tower Added Successfully");
+                break;
+                
+            case 2:
+                View(Towers);
+                break;
+                
+            case 3:
+                    Searchs.Search(Towers);
+                break;
+                
+            case 4:
+                Action.Del(Towers);             // Reload after delete
+                Towers = Storage.LoadTowers();
+                break;
+                
+            case 5:
+                Action.Edit(Towers);
+                    Towers = Storage.LoadTowers();   // Reload after edit
 
-
-                    if (!Yes())
-                    {
-                        return;
-                    }
                     break;
-                case 3:
-                    if (Towers != null)
-                    {
-                        Searchs.Search(Towers);
-                    }
-                    break;
-                case 4:
-                    if (Towers != null)
-                    {
-                        Action.Del(Towers);
-                        Storage.SaveTower(Towers, path);
-                    }
-                    if (!Yes())
-                    {
-                        return;
-                    }
-                    break;
-                case 5:
-                    if (Towers != null)
-                    {
-                        Action.Edit(Towers);
-                        Storage.SaveTower(Towers, path);
-                    }
-                    if (!Yes())
-                    {
-                        return;
-                    }
-                    break;
-                case 6:
-                    if (Towers != null)
-                    {
-                        Stat(Towers);
-                    }
-                    if (!Yes())
-                    {
-                        return;
-                    }
-                    break;
+                
+            case 6:
+                    Stat(Towers);
+                break;
                 case 7:
                     Console.WriteLine("Thank You");
                     return;

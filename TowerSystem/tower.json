@@ -1,58 +1,9 @@
 [
   {
     "Id": 1,
-    "Name": "Opay Tower",
-    "Locate": "Maintenance",
-    "Status": "Active",
-    "CreatedAt": "0001-01-01T00:00:00"
-  },
-  {
-    "Id": 2,
     "Name": "Airtel Tower",
-    "Locate": "Ibadan",
-    "Status": "Active",
-    "CreatedAt": "0001-01-01T00:00:00"
-  },
-  {
-    "Id": 3,
-    "Name": "Star Link",
-    "Locate": "London",
-    "Status": "Active",
-    "CreatedAt": "0001-01-01T00:00:00"
-  },
-  {
-    "Id": 4,
-    "Name": "Spectranet Tower",
-    "Locate": "Paris",
-    "Status": "Inactive",
-    "CreatedAt": "0001-01-01T00:00:00"
-  },
-  {
-    "Id": 5,
-    "Name": "Glo Tower",
-    "Locate": "Ibadan",
-    "Status": "Active",
-    "CreatedAt": "0001-01-01T00:00:00"
-  },
-  {
-    "Id": 6,
-    "Name": "MTN Tower",
-    "Locate": "Lagos",
-    "Status": "Active",
-    "CreatedAt": "0001-01-01T00:00:00"
-  },
-  {
-    "Id": 7,
-    "Name": "Airtel 5G Tower",
-    "Locate": "Ilorin",
-    "Status": "Active",
-    "CreatedAt": "0001-01-01T00:00:00"
-  },
-  {
-    "Id": 8,
-    "Name": "MTN 5G Tower",
     "Locate": "Abuja",
     "Status": "Active",
-    "CreatedAt": "2026-07-07T01:01:32.6149311+01:00"
+    "CreatedAt": "2026-07-09T12:05:04.7575116+01:00"
   }
 ]
